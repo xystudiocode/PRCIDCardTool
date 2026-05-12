@@ -1,0 +1,2 @@
+PRCIDCardTool: cli.py
+	python -m nuitka --msvc=latest --remove-output --company-name="xystudio" --copyright="Copyright 2026 xystudio" --trademarks="xystudio" --product-version="1.0.0" --standalone --file-description="PRCIDCardTool" --product-name="PRCIDCardTool" --file-version="1.0.0" cli.py
